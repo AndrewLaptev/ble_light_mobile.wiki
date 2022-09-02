@@ -6,6 +6,10 @@ The structure of interaction between the main classes and modules of the applica
 
 # Algorithm
 
+**Input data:** graphical user input of RSSI threshold, brightness and color temperature
+
+**Output data:** send to BLightESP32 app `input_brightness/input_color_temp` message
+
 First, the application receives information about the RSSI threshold (at the moment the user does this), which allows the application to determine at what "distance" in the dBm the BLightESP32 application signal should be searched. After that, the search begins and the connection via Bluetooth Low Energy immediately to all devices (lamps) with the BLightESP32 application. The control is carried out from a single interface by all lamps at once. At the same time, other users can be connected to the lamps, so the light modes between users are averaged.
 
 # Getting Started
